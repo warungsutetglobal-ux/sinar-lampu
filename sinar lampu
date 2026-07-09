@@ -1,0 +1,23 @@
+SinarLampuScraper/
+│
+├── scrape.py                 ← program utama
+├── requirements.txt          ← daftar library
+├── config.py                 ← setting jumlah thread
+├── downloader.py             ← download gambar
+├── parser.py                 ← parsing data produk
+├── pdf_export.py             ← membuat PDF
+├── excel_export.py           ← membuat Excel
+├── resume.py                 ← checkpoint otomatis
+├── products.csv
+├── products.xlsx
+├── products.pdf
+│
+├── images/
+│      ├── Produk1.jpg
+│      ├── Produk2.jpg
+│      └── ...
+│
+└── .vscode/
+       ├── launch.json
+       ├── tasks.json
+       └── settings.json
